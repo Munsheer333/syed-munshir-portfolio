@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2D0A18"/>
+      <stop offset="1" stop-color="#120308"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 220) rotate(90) scale(220 260)">
+      <stop stop-color="#EC4899" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#EC4899" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="btn2" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FF2E6E"/>
+      <stop offset="1" stop-color="#BE123C"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="480" rx="20" fill="url(#bg2)"/>
+  <rect width="800" height="480" rx="20" fill="url(#glow2)"/>
+
+  <rect x="36" y="30" width="728" height="420" rx="16" fill="#18060D" stroke="#FF4078" stroke-opacity="0.28" stroke-width="1.5"/>
+  <circle cx="62" cy="54" r="5.5" fill="#FB7185"/>
+  <circle cx="82" cy="54" r="5.5" fill="#FBBF24" fill-opacity="0.7"/>
+  <circle cx="102" cy="54" r="5.5" fill="#34D399" fill-opacity="0.7"/>
+  <rect x="255" y="44" width="290" height="20" rx="10" fill="#2A0B16" stroke="#FF2E6E" stroke-opacity="0.2"/>
+  <text x="400" y="58" text-anchor="middle" fill="#FDA4AF" font-family="monospace" font-size="10">emotion-recommender // streamlit + flask</text>
+
+  <!-- Sentiment Input Banner -->
+  <rect x="64" y="92" width="672" height="86" rx="12" fill="#240813" stroke="#FF2E6E" stroke-opacity="0.32"/>
+  <text x="84" y="118" fill="#FB7185" font-family="monospace" font-size="11" font-weight="600">NLP SENTIMENT PROMPT</text>
+  <text x="84" y="144" fill="#FFF1F2" font-family="sans-serif" font-size="14">"Feeling nostalgic and looking for an inspiring sci-fi adventure..."</text>
+  <rect x="576" y="118" width="140" height="34" rx="17" fill="url(#btn2)"/>
+  <text x="646" y="139" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="600">Analyze Mood</text>
+
+  <!-- Detected Emotions & Hybrid Stack -->
+  <rect x="64" y="196" width="212" height="224" rx="12" fill="#200710" stroke="#FF2E6E" stroke-opacity="0.24"/>
+  <text x="82" y="224" fill="#FB7185" font-family="monospace" font-size="11" font-weight="600">HYBRID ENGINE</text>
+  <rect x="82" y="242" width="176" height="36" rx="8" fill="#2E0C19"/>
+  <text x="96" y="264" fill="#FFF1F2" font-family="monospace" font-size="11">TF-IDF Vectorizer</text>
+  <rect x="82" y="288" width="176" height="36" rx="8" fill="#2E0C19"/>
+  <text x="96" y="310" fill="#FFF1F2" font-family="monospace" font-size="11">SVD Matrix Factor</text>
+  <rect x="82" y="334" width="176" height="36" rx="8" fill="#2E0C19"/>
+  <text x="96" y="356" fill="#FFF1F2" font-family="monospace" font-size="11">KNN Similarity</text>
+  <text x="82" y="398" fill="#34D399" font-family="monospace" font-size="11">+20% Accuracy Gain</text>
+
+  <!-- Movie Cards -->
+  <rect x="296" y="196" width="138" height="224" rx="12" fill="#260914" stroke="#FF4078" stroke-opacity="0.34"/>
+  <rect x="310" y="210" width="110" height="124" rx="8" fill="#3B0F21"/>
+  <circle cx="365" cy="272" r="24" fill="#FF2E6E" fill-opacity="0.25" stroke="#FF2E6E" stroke-opacity="0.6"/>
+  <text x="365" y="277" text-anchor="middle" fill="#FFF1F2" font-family="monospace" font-size="12">96%</text>
+  <text x="310" y="356" fill="#FFF1F2" font-family="sans-serif" font-size="12.5" font-weight="600">Interstellar</text>
+  <text x="310" y="376" fill="#FDA4AF" font-family="monospace" font-size="10">Mood: Inspired</text>
+  <rect x="310" y="388" width="78" height="18" rx="9" fill="#FF2E6E" fill-opacity="0.18"/>
+  <text x="349" y="400" text-anchor="middle" fill="#FDA4AF" font-family="monospace" font-size="9">Sci-Fi</text>
+
+  <rect x="448" y="196" width="138" height="224" rx="12" fill="#260914" stroke="#FF4078" stroke-opacity="0.28"/>
+  <rect x="462" y="210" width="110" height="124" rx="8" fill="#3B0F21"/>
+  <circle cx="517" cy="272" r="24" fill="#FF2E6E" fill-opacity="0.22" stroke="#FF2E6E" stroke-opacity="0.5"/>
+  <text x="517" y="277" text-anchor="middle" fill="#FFF1F2" font-family="monospace" font-size="12">93%</text>
+  <text x="462" y="356" fill="#FFF1F2" font-family="sans-serif" font-size="12.5" font-weight="600">The Martian</text>
+  <text x="462" y="376" fill="#FDA4AF" font-family="monospace" font-size="10">Mood: Hopeful</text>
+  <rect x="462" y="388" width="82" height="18" rx="9" fill="#FF2E6E" fill-opacity="0.18"/>
+  <text x="503" y="400" text-anchor="middle" fill="#FDA4AF" font-family="monospace" font-size="9">Adventure</text>
+
+  <rect x="600" y="196" width="136" height="224" rx="12" fill="#260914" stroke="#FF4078" stroke-opacity="0.24"/>
+  <rect x="614" y="210" width="108" height="124" rx="8" fill="#3B0F21"/>
+  <circle cx="668" cy="272" r="24" fill="#FF2E6E" fill-opacity="0.2" stroke="#FF2E6E" stroke-opacity="0.45"/>
+  <text x="668" y="277" text-anchor="middle" fill="#FFF1F2" font-family="monospace" font-size="12">91%</text>
+  <text x="614" y="356" fill="#FFF1F2" font-family="sans-serif" font-size="12.5" font-weight="600">Arrival</text>
+  <text x="614" y="376" fill="#FDA4AF" font-family="monospace" font-size="10">Mood: Curious</text>
+  <rect x="614" y="388" width="76" height="18" rx="9" fill="#FF2E6E" fill-opacity="0.18"/>
+  <text x="652" y="400" text-anchor="middle" fill="#FDA4AF" font-family="monospace" font-size="9">Drama</text>
+</svg>

@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #120308;
+    color: #fff1f2;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    .animate-bg-glow {
+      animation: none !important;
+    }
+  }
+
+  body {
+    font-family: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    background: radial-gradient(circle at 20% 10%, #4b0d22 0%, #240610 42%, #120308 100%);
+    min-height: 100vh;
+  }
+
+  :focus-visible {
+    outline: 2px solid #ff2e6e;
+    outline-offset: 2px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #140409;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #9f1239, #ff2e6e);
+    border-radius: 9999px;
+  }
+}
+
+@keyframes gradientShift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translate3d(2%, -2%, 0) scale(1.06);
+    opacity: 0.78;
+  }
+}
+
+.animate-bg-glow {
+  animation: gradientShift 14s ease-in-out infinite;
+}
+
+.glass-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(56, 12, 27, 0.62) 0%,
+    rgba(24, 5, 12, 0.78) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.neon-card-border {
+  border: 1px solid rgba(255, 64, 120, 0.24);
+  box-shadow:
+    0 14px 40px -16px rgba(0, 0, 0, 0.8),
+    0 0 28px -10px rgba(255, 46, 110, 0.26),
+    inset 0 1px 0 rgba(255, 182, 204, 0.08);
+}
+
+.neon-card-border:hover {
+  border-color: rgba(255, 64, 120, 0.55);
+  box-shadow:
+    0 20px 45px -16px rgba(0, 0, 0, 0.85),
+    0 0 38px -6px rgba(255, 46, 110, 0.42),
+    inset 0 1px 0 rgba(255, 182, 204, 0.16);
+}
