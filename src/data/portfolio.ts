@@ -25,7 +25,7 @@ export const PROFILE = {
   role: "Software Engineer | Python Backend Developer",
   heroTitle: "Python Backend Developer",
   availability: "Open to Backend & AI Roles",
-  location: "Nellore, India",
+  location: "Bengaluru, India",
   availabilityStatus: "Available Now",
   email: "munsheer333@gmail.com",
   phone: "+91 9398825735",
